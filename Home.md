@@ -36,4 +36,6 @@ bootstrap/
     └── glyphicons-halflings-regular.woff2
 ````````
 
-This is the most basic form of Bootstrap: precompiled files for quick drop-in usage in nearly any web project
+This is the most basic form of Bootstrap: precompiled files for quick drop-in usage in nearly any web project.
+They provide compiled CSS and js files with their minified files.
+.map files are [source maps](https://developers.google.com/web/tools/chrome-devtools/javascript/source-maps) which makes debugging of minified files easy.There are also some optional files are available like- bootstrap theme files and glyphicons.
